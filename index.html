@@ -1,31 +1,32 @@
-<link href="https://db.onlinewebfonts.com/c/ab0e848e0e83a85a5af69f5acf1ebe73?family=Cursed+Timer+ULiL" rel="stylesheet">
-
-<html>
-    <head>
-        <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
-        <div class="container">
-            <div class="team-score">
-                <h3>HOME</h3>
-                <div class="score-box"><p id="home-score">0</p></div>
-                <div class="press-buttons">
-                    <button class="add-points" id="plus-1" onclick="plusOne()">+1</button> 
-                    <button class="add-points" id="plus-2" onclick="plusTwo()">+2</button>
-                    <button class="add-points" id="plus-3" onclick="plusThree()">+3</button>
-                </div>
-                
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scoreboard App</title>
+    <link href="https://db.onlinewebfonts.com/c/ab0e848e0e83a85a5af69f5acf1ebe73?family=Cursed+Timer+ULiL" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main class="container">
+        <section class="team-score home">
+            <h3>HOME</h3>
+            <div class="score-box"><p id="home-score">0</p></div>
+            <div class="press-buttons">
+                <button class="add-points" onclick="plusOne()">+1</button>
+                <button class="add-points" onclick="plusTwo()">+2</button>
+                <button class="add-points" onclick="plusThree()">+3</button>
             </div>
-            <div class="team-score">
-                <h3>GUEST</h3>
-                <div class="score-box"><p id="guest-score">0</p></div>
-                <div class="press-buttons">
-                    <button class="add-points" id="plus-1" onclick="plusOneGuest()">+1</button> 
-                    <button class="add-points" id="plus-2" onclick="plusTwoGuest()">+2</button>
-                    <button class="add-points" id="plus-3" onclick="plusThreeGuest()">+3</button>
-                </div>
+        </section>
+        <section class="team-score away">
+            <h3>AWAY</h3>
+            <div class="score-box"><p id="guest-score">0</p></div>
+            <div class="press-buttons">
+                <button class="add-points" onclick="plusOneGuest()">+1</button>
+                <button class="add-points" onclick="plusTwoGuest()">+2</button>
+                <button class="add-points" onclick="plusThreeGuest()">+3</button>
             </div>
-        </div>
-        <script src="index.js"></script>
-    </body>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
 </html>
